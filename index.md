@@ -1,6 +1,6 @@
 # Derek Pedersen
 
-## Founding Engineer by Day, Ski Bum on the Weekend
+## Founding Engineer by Day, Ski Bum by Weekend
 
 - [github](https://www.github.com/derekpedersen)
 - [pedersen.io](https://www.pedersen.io)
