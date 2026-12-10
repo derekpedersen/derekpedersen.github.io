@@ -6,68 +6,66 @@
 - [pedersen.io](https://www.pedersen.io)
 - [linkedin](https://www.linkedin.com/in/derek-pedersen-67105415/)
 - <a href="https://derek.pedersen.io/api/resume/download" target="_blank">resume</a>
-- [jira](https://derekpedersen.atlassian.net/secure/RapidBoard.jspa?projectKey=DP&rapidView=7)
+- [jenkins](https://jenkins.pedersen.io)
 
-I'm a founding engineer and full stack software engineer with experience in healthcare, e-commerce, consulting, and other business environments. I've been developing software professionally since 2012, with experience leading teams, setting technical direction, and building data-heavy platforms. Most of my recent work has focused on healthcare price transparency, infrastructure, and systems that turn large amounts of raw data into usable products.
+Founding engineer and full stack software engineer working across healthcare, e-commerce, and consulting since 2012.
 
-### Software
+Most recent work is in healthcare price transparency and platform development, focused on converting large machine-readable datasets into usable APIs and products.
 
-- 12+ years: engineer, team lead, architect
+### Technical Stack
 
 #### Backend
 
-- 10+ years: [Golang](https://golang.org/)
-- 10+ years: [C#](https://docs.microsoft.com/en-us/dotnet/csharp/)
-- 4+ years: [Java](https://www.java.com/)
+- 10 yrs (2016-present): [Golang](https://golang.org/)
+- 6 yrs (2012-2018): [C#](https://docs.microsoft.com/en-us/dotnet/csharp/)
+- 3 yrs (2019-2022): [Java](https://www.java.com/)
 
 #### Frontend
 
-- 7+ years: [Vue](https://vuejs.org/)
-- 5+ years: [React](https://reactjs.org/)
-- 5+ years: [Angular](https://angular.io/) (1.0, 1.5, 2.0+)
-- 3+ years: [jQuery](https://jquery.com/)
-- 3+ years: [ASP.NET web forms](https://www.asp.net/web-forms)
+- 7 yrs (2019-present): [Vue](https://vuejs.org/)
+- 5 yrs (2017-2022): [React](https://reactjs.org/)
+- 5 yrs (2013-2018): [Angular](https://angular.io/)
 
-#### Infrastructure
+#### Infrastructure and Platform
 
-- 12+ years: [Docker](https://www.docker.com/)
-- 10+ years: [Kubernetes](https://kubernetes.io/)
-- 7+ years: [Helm](https://helm.sh/)
-- 4+ years: [Google Cloud](https://cloud.google.com/) / [GKE](https://cloud.google.com/kubernetes-engine)
-- 3+ years: [AWS](https://aws.amazon.com/) / [EKS](https://aws.amazon.com/eks/)
+- 12 yrs (2014-present): [Docker](https://www.docker.com/)
+- 10 yrs (2016-present): [Kubernetes](https://kubernetes.io/)
+- 7 yrs (2019-present): [Helm](https://helm.sh/)
+- 4+ yrs: [Google Cloud](https://cloud.google.com/) / [GKE](https://cloud.google.com/kubernetes-engine)
+- 3+ yrs: [AWS](https://aws.amazon.com/) / [EKS](https://aws.amazon.com/eks/)
+
+#### Legacy Stack
+
+- [jQuery](https://jquery.com/)
+- [ASP.NET Web Forms](https://www.asp.net/web-forms)
+- Visual Basic
+- Ruby on Rails
 
 #### Preferred Environment
 
-Definitely [Debian](https://www.debian.org/) based [Linux](https://www.linuxfoundation.org/).
+[Debian](https://www.debian.org/) based [Linux](https://www.linuxfoundation.org/).
 
-### Projects
-
-When I have free time, I work on one of these [projects](https://derekpedersen.atlassian.net/secure/RapidBoard.jspa?projectKey=DP&rapidView=7).
+### Selected Projects
 
 #### [pedersen.io](https://pedersen.io)
 
-- [github](https://github.com/pedersen-io)
+- [pedersen.io org](https://github.com/pedersen-io)
 - [pedersen.io in vue](https://github.com/derekpedersen/pedersen.io-spa-vue)
 - [derek.pedersen.io in angular](https://github.com/pedersen-io/derek.pedersen.io-spa-angular)
 - [jasper.pedersen.io in react](https://github.com/pedersen-io/jasper.pedersen.io-spa-react)
 - [resume api in dotnet core](https://github.com/derekpedersen/resume-api-dotnetcore)
 
-##### [jenkins.pedersen.io](https://jenkins.pedersen.io)
+#### [jenkins.pedersen.io](https://jenkins.pedersen.io)
 
-- ~~[coveralls.io](https://coveralls.io/github/derekpedersen)~~ *no longer maintaining this*
 - [gke jenkins](https://github.com/pedersen-io/gke-jenkins)
 - [jenkins base build image](https://github.com/pedersen-io/gke-jenkins/blob/master/Dockerfile)
 - [jenkins golang build image](https://github.com/pedersen-io/gke-jenkins/blob/master/golang/Dockerfile)
 - [jenkins node build image](https://github.com/pedersen-io/gke-jenkins/blob/master/node/Dockerfile)
 - [jenkins dotnet core build image](https://github.com/pedersen-io/gke-jenkins/blob/master/dotnetcore/Dockerfile)
 
-##### [jupyter.pedersen.io](https://jupyter.pedersen.io)
+#### Kubernetes
 
-[!! Under Construction !!](https://github.com/pedersen-io/gke-jupyter)
-
-#### [Kubernetes](https://cloud.google.com/kubernetes-engine/)
-
-- [gke nginx ingresses](https://github.com/derekpedersen/gke-nginx-proxy) *coming soon: defined within individual helm charts, so this will hopefully be deprecated sooner rather than later*
+- [kube-me-up](https://github.com/derekpedersen/kube-me-up)
 
 #### [celebrityskateboards.com](https://celebrityskateboards.com)
 
